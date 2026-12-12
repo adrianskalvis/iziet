@@ -1,24 +1,24 @@
 {
- "generatedAt": "2026-12-11T17:43:21.063Z",
- "count": 2658,
+ "generatedAt": "2026-12-12T05:41:55.658Z",
+ "count": 2627,
  "sources": [
   {
    "id": "apollo-kino",
    "name": "Apollo Kino",
    "homepage": "https://www.apollokino.lv",
    "state": "cached",
-   "count": 67,
-   "fetchedAt": "2026-12-11T17:40:04.311Z",
-   "lastOkAt": "2026-12-11T17:40:04.311Z"
+   "count": 69,
+   "fetchedAt": "2026-12-12T05:40:05.785Z",
+   "lastOkAt": "2026-12-12T05:40:05.785Z"
   },
   {
    "id": "forum-cinemas",
    "name": "Forum Cinemas",
    "homepage": "https://www.forumcinemas.lv",
    "state": "ok",
-   "count": 99,
-   "fetchedAt": "2026-12-11T17:43:25.073Z",
-   "lastOkAt": "2026-12-11T17:43:25.073Z"
+   "count": 101,
+   "fetchedAt": "2026-12-12T05:41:59.570Z",
+   "lastOkAt": "2026-12-12T05:41:59.570Z"
   },
   {
    "id": "curated",
@@ -77,8 +77,8 @@
    "homepage": "https://saulkrasti.lv/events/",
    "state": "cached",
    "count": 34,
-   "fetchedAt": "2026-12-11T17:40:07.395Z",
-   "lastOkAt": "2026-12-11T17:40:07.395Z"
+   "fetchedAt": "2026-12-12T05:40:09.850Z",
+   "lastOkAt": "2026-12-12T05:40:09.850Z"
   },
   {
    "id": "daugavpils",
@@ -103,9 +103,9 @@
    "name": "Latvijas Nacionālais simfoniskais orķestris",
    "homepage": "https://www.lnso.lv/event-list/",
    "state": "cached",
-   "count": 25,
-   "fetchedAt": "2026-12-11T17:42:54.822Z",
-   "lastOkAt": "2026-12-11T17:42:54.822Z"
+   "count": 24,
+   "fetchedAt": "2026-12-12T05:41:24.740Z",
+   "lastOkAt": "2026-12-12T05:41:24.740Z"
   },
   {
    "id": "dailes",
@@ -543,8 +543,8 @@
    "homepage": "https://dzintarukoncertzale.lv/",
    "state": "cached",
    "count": 41,
-   "fetchedAt": "2026-12-11T17:42:57.583Z",
-   "lastOkAt": "2026-12-11T17:42:57.583Z"
+   "fetchedAt": "2026-12-12T05:41:26.794Z",
+   "lastOkAt": "2026-12-12T05:41:26.794Z"
   },
   {
    "id": "aluksne",
