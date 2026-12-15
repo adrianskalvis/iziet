@@ -1,24 +1,24 @@
 {
- "generatedAt": "2026-12-14T17:41:30.476Z",
- "count": 2555,
+ "generatedAt": "2026-12-15T05:41:14.410Z",
+ "count": 2541,
  "sources": [
   {
    "id": "apollo-kino",
    "name": "Apollo Kino",
    "homepage": "https://www.apollokino.lv",
    "state": "cached",
-   "count": 58,
-   "fetchedAt": "2026-12-14T17:40:07.554Z",
-   "lastOkAt": "2026-12-14T17:40:07.554Z"
+   "count": 56,
+   "fetchedAt": "2026-12-15T05:40:06.730Z",
+   "lastOkAt": "2026-12-15T05:40:06.730Z"
   },
   {
    "id": "forum-cinemas",
    "name": "Forum Cinemas",
    "homepage": "https://www.forumcinemas.lv",
    "state": "ok",
-   "count": 88,
-   "fetchedAt": "2026-12-14T17:41:34.394Z",
-   "lastOkAt": "2026-12-14T17:41:34.394Z"
+   "count": 90,
+   "fetchedAt": "2026-12-15T05:41:16.404Z",
+   "lastOkAt": "2026-12-15T05:41:16.404Z"
   },
   {
    "id": "curated",
@@ -77,8 +77,8 @@
    "homepage": "https://saulkrasti.lv/events/",
    "state": "cached",
    "count": 32,
-   "fetchedAt": "2026-12-14T17:40:10.743Z",
-   "lastOkAt": "2026-12-14T17:40:10.743Z"
+   "fetchedAt": "2026-12-15T05:40:09.712Z",
+   "lastOkAt": "2026-12-15T05:40:09.712Z"
   },
   {
    "id": "daugavpils",
@@ -104,8 +104,8 @@
    "homepage": "https://www.lnso.lv/event-list/",
    "state": "cached",
    "count": 24,
-   "fetchedAt": "2026-12-14T17:40:56.174Z",
-   "lastOkAt": "2026-12-14T17:40:56.174Z"
+   "fetchedAt": "2026-12-15T05:40:49.041Z",
+   "lastOkAt": "2026-12-15T05:40:49.041Z"
   },
   {
    "id": "dailes",
@@ -543,8 +543,8 @@
    "homepage": "https://dzintarukoncertzale.lv/",
    "state": "cached",
    "count": 40,
-   "fetchedAt": "2026-12-14T17:40:58.244Z",
-   "lastOkAt": "2026-12-14T17:40:58.244Z"
+   "fetchedAt": "2026-12-15T05:40:51.475Z",
+   "lastOkAt": "2026-12-15T05:40:51.475Z"
   },
   {
    "id": "aluksne",
