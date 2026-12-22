@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-22T05:42:25.616Z",
- "count": 2214,
+ "generatedAt": "2026-12-22T14:01:21.808Z",
+ "count": 2249,
  "sources": [
   {
    "id": "apollo-kino",
@@ -16,27 +16,27 @@
    "name": "Forum Cinemas",
    "homepage": "https://www.forumcinemas.lv",
    "state": "ok",
-   "count": 86,
-   "fetchedAt": "2026-12-22T05:42:28.891Z",
-   "lastOkAt": "2026-12-22T05:42:28.891Z"
+   "count": 85,
+   "fetchedAt": "2026-12-22T14:01:24.379Z",
+   "lastOkAt": "2026-12-22T14:01:24.379Z"
   },
   {
    "id": "curated",
    "name": "Kurētie pasākumi",
    "homepage": "https://adrianskalvis.github.io/iziet/par",
-   "state": "cached",
+   "state": "ok",
    "count": 5,
-   "fetchedAt": "2026-12-22T00:36:35.894Z",
-   "lastOkAt": "2026-12-22T00:36:35.894Z"
+   "fetchedAt": "2026-12-22T14:01:21.934Z",
+   "lastOkAt": "2026-12-22T14:01:21.934Z"
   },
   {
    "id": "fienta",
    "name": "Fienta",
    "homepage": "https://fienta.com/lv",
-   "state": "cached",
-   "count": 174,
-   "fetchedAt": "2026-12-22T00:36:43.657Z",
-   "lastOkAt": "2026-12-22T00:36:43.657Z"
+   "state": "ok",
+   "count": 178,
+   "fetchedAt": "2026-12-22T14:01:29.901Z",
+   "lastOkAt": "2026-12-22T14:01:29.901Z"
   },
   {
    "id": "bilesuserviss",
@@ -66,10 +66,10 @@
    "id": "daugavpils-ical",
    "name": "Visit Daugavpils",
    "homepage": "https://www.visitdaugavpils.lv/pasakumi/",
-   "state": "cached",
+   "state": "ok",
    "count": 80,
-   "fetchedAt": "2026-12-22T00:36:37.816Z",
-   "lastOkAt": "2026-12-22T00:36:37.816Z"
+   "fetchedAt": "2026-12-22T14:01:23.686Z",
+   "lastOkAt": "2026-12-22T14:01:23.686Z"
   },
   {
    "id": "saulkrasti",
@@ -84,19 +84,19 @@
    "id": "daugavpils",
    "name": "Daugavpils pilsētas afiša",
    "homepage": "https://www.daugavpils.lv/afisa/",
-   "state": "cached",
-   "count": 32,
-   "fetchedAt": "2026-12-22T00:42:24.962Z",
-   "lastOkAt": "2026-12-22T00:42:24.962Z"
+   "state": "ok",
+   "count": 33,
+   "fetchedAt": "2026-12-22T14:07:21.783Z",
+   "lastOkAt": "2026-12-22T14:07:21.783Z"
   },
   {
    "id": "liepaja",
    "name": "Liepājas pasākumu kalendārs",
    "homepage": "https://kalendars.liepaja.lv/lv/",
-   "state": "cached",
-   "count": 281,
-   "fetchedAt": "2026-12-22T00:39:44.255Z",
-   "lastOkAt": "2026-12-22T00:39:44.255Z"
+   "state": "ok",
+   "count": 272,
+   "fetchedAt": "2026-12-22T14:04:28.502Z",
+   "lastOkAt": "2026-12-22T14:04:28.502Z"
   },
   {
    "id": "lnso",
@@ -111,253 +111,253 @@
    "id": "dailes",
    "name": "Dailes teātris",
    "homepage": "https://www.dailesteatris.lv/lv/kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 162,
-   "fetchedAt": "2026-12-22T00:36:37.776Z",
-   "lastOkAt": "2026-12-22T00:36:37.776Z"
+   "fetchedAt": "2026-12-22T14:01:23.889Z",
+   "lastOkAt": "2026-12-22T14:01:23.889Z"
   },
   {
    "id": "jekabpils",
    "name": "Visit Jēkabpils",
    "homepage": "https://visit.jekabpils.lv/lv/visi-pasakumi/",
-   "state": "cached",
+   "state": "ok",
    "count": 49,
-   "fetchedAt": "2026-12-22T00:37:33.086Z",
-   "lastOkAt": "2026-12-22T00:37:33.086Z"
+   "fetchedAt": "2026-12-22T14:02:18.963Z",
+   "lastOkAt": "2026-12-22T14:02:18.963Z"
   },
   {
    "id": "bauska",
    "name": "Visit Bauska",
    "homepage": "https://visit.bauska.lv/lv/pasakumi/",
-   "state": "cached",
+   "state": "ok",
    "count": 6,
-   "fetchedAt": "2026-12-22T00:36:46.465Z",
-   "lastOkAt": "2026-12-22T00:36:46.465Z"
+   "fetchedAt": "2026-12-22T14:01:32.499Z",
+   "lastOkAt": "2026-12-22T14:01:32.499Z"
   },
   {
    "id": "liveriga",
    "name": "Live Riga",
    "homepage": "https://www.liveriga.com",
-   "state": "cached",
-   "count": 116,
-   "fetchedAt": "2026-12-22T00:39:15.006Z",
-   "lastOkAt": "2026-12-22T00:39:15.006Z"
+   "state": "ok",
+   "count": 118,
+   "fetchedAt": "2026-12-22T14:04:04.744Z",
+   "lastOkAt": "2026-12-22T14:04:04.744Z"
   },
   {
    "id": "muni-riga",
    "name": "Rīga (pašvaldība)",
    "homepage": "https://www.riga.lv/lv/notikumu-kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 6,
-   "fetchedAt": "2026-12-22T00:37:34.942Z",
-   "lastOkAt": "2026-12-22T00:37:34.942Z"
+   "fetchedAt": "2026-12-22T14:03:15.111Z",
+   "lastOkAt": "2026-12-22T14:03:15.111Z"
   },
   {
    "id": "muni-jurmala",
    "name": "Jūrmala (pašvaldība)",
    "homepage": "https://www.jurmala.lv/lv/notikumu-kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 67,
-   "fetchedAt": "2026-12-22T00:37:01.799Z",
-   "lastOkAt": "2026-12-22T00:37:01.799Z"
+   "fetchedAt": "2026-12-22T14:02:11.176Z",
+   "lastOkAt": "2026-12-22T14:02:11.176Z"
   },
   {
    "id": "muni-ogre",
    "name": "Ogres novads (pašvaldība)",
    "homepage": "https://www.ogresnovads.lv/lv/notikumu-kalendars",
-   "state": "cached",
-   "count": 41,
-   "fetchedAt": "2026-12-22T00:37:12.609Z",
-   "lastOkAt": "2026-12-22T00:37:12.609Z"
+   "state": "ok",
+   "count": 52,
+   "fetchedAt": "2026-12-22T14:02:30.144Z",
+   "lastOkAt": "2026-12-22T14:02:30.144Z"
   },
   {
    "id": "muni-jekabpils",
    "name": "Jēkabpils (pašvaldība)",
    "homepage": "https://www.jekabpils.lv/lv/notikumu-kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 1,
-   "fetchedAt": "2026-12-22T00:37:15.224Z",
-   "lastOkAt": "2026-12-22T00:37:15.224Z"
+   "fetchedAt": "2026-12-22T14:02:19.821Z",
+   "lastOkAt": "2026-12-22T14:02:19.821Z"
   },
   {
    "id": "muni-marupe",
    "name": "Mārupes novads (pašvaldība)",
    "homepage": "https://www.marupe.lv/lv/notikumu-kalendars",
-   "state": "cached",
-   "count": 23,
-   "fetchedAt": "2026-12-22T00:37:24.132Z",
-   "lastOkAt": "2026-12-22T00:37:24.132Z"
+   "state": "ok",
+   "count": 24,
+   "fetchedAt": "2026-12-22T14:02:35.723Z",
+   "lastOkAt": "2026-12-22T14:02:35.723Z"
   },
   {
    "id": "muni-adazi",
    "name": "Ādažu novads (pašvaldība)",
    "homepage": "https://www.adazunovads.lv/lv/notikumu-kalendars",
-   "state": "cached",
-   "count": 8,
-   "fetchedAt": "2026-12-22T00:37:25.151Z",
-   "lastOkAt": "2026-12-22T00:37:25.151Z"
+   "state": "ok",
+   "count": 9,
+   "fetchedAt": "2026-12-22T14:02:31.368Z",
+   "lastOkAt": "2026-12-22T14:02:31.368Z"
   },
   {
    "id": "muni-bauska",
    "name": "Bauskas novads (pašvaldība)",
    "homepage": "https://www.bauskasnovads.lv/lv/notikumu-kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 82,
-   "fetchedAt": "2026-12-22T00:37:35.543Z",
-   "lastOkAt": "2026-12-22T00:37:35.543Z"
+   "fetchedAt": "2026-12-22T14:03:01.748Z",
+   "lastOkAt": "2026-12-22T14:03:01.748Z"
   },
   {
    "id": "muni-dobele",
    "name": "Dobeles novads (pašvaldība)",
    "homepage": "https://www.dobele.lv/lv/notikumu-kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 16,
-   "fetchedAt": "2026-12-22T00:37:39.935Z",
-   "lastOkAt": "2026-12-22T00:37:39.935Z"
+   "fetchedAt": "2026-12-22T14:02:49.697Z",
+   "lastOkAt": "2026-12-22T14:02:49.697Z"
   },
   {
    "id": "muni-gulbene",
    "name": "Gulbenes novads (pašvaldība)",
    "homepage": "https://www.gulbene.lv/lv/notikumu-kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 52,
-   "fetchedAt": "2026-12-22T00:37:55.219Z",
-   "lastOkAt": "2026-12-22T00:37:55.219Z"
+   "fetchedAt": "2026-12-22T14:02:56.801Z",
+   "lastOkAt": "2026-12-22T14:02:56.801Z"
   },
   {
    "id": "muni-limbazi",
    "name": "Limbažu novads (pašvaldība)",
    "homepage": "https://www.limbazunovads.lv/lv/notikumu-kalendars",
-   "state": "cached",
-   "count": 24,
-   "fetchedAt": "2026-12-22T00:37:45.790Z",
-   "lastOkAt": "2026-12-22T00:37:45.790Z"
+   "state": "ok",
+   "count": 31,
+   "fetchedAt": "2026-12-22T14:03:21.604Z",
+   "lastOkAt": "2026-12-22T14:03:21.604Z"
   },
   {
    "id": "muni-ludza",
    "name": "Ludzas novads (pašvaldība)",
    "homepage": "https://www.ludzasnovads.lv/lv/notikumu-kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 47,
-   "fetchedAt": "2026-12-22T00:38:03.267Z",
-   "lastOkAt": "2026-12-22T00:38:03.267Z"
+   "fetchedAt": "2026-12-22T14:03:07.182Z",
+   "lastOkAt": "2026-12-22T14:03:07.182Z"
   },
   {
    "id": "muni-smiltene",
    "name": "Smiltenes novads (pašvaldība)",
    "homepage": "https://www.smiltenesnovads.lv/lv/notikumu-kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 64,
-   "fetchedAt": "2026-12-22T00:38:17.162Z",
-   "lastOkAt": "2026-12-22T00:38:17.162Z"
+   "fetchedAt": "2026-12-22T14:03:48.985Z",
+   "lastOkAt": "2026-12-22T14:03:48.985Z"
   },
   {
    "id": "muni-talsi",
    "name": "Talsu novads (pašvaldība)",
    "homepage": "https://www.talsunovads.lv/lv/notikumu-kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 36,
-   "fetchedAt": "2026-12-22T00:38:10.111Z",
-   "lastOkAt": "2026-12-22T00:38:10.111Z"
+   "fetchedAt": "2026-12-22T14:03:35.111Z",
+   "lastOkAt": "2026-12-22T14:03:35.111Z"
   },
   {
    "id": "muni-tukums",
    "name": "Tukuma novads (pašvaldība)",
    "homepage": "https://www.tukums.lv/lv/notikumu-kalendars",
-   "state": "cached",
-   "count": 24,
-   "fetchedAt": "2026-12-22T00:38:10.426Z",
-   "lastOkAt": "2026-12-22T00:38:10.426Z"
+   "state": "ok",
+   "count": 35,
+   "fetchedAt": "2026-12-22T14:03:48.334Z",
+   "lastOkAt": "2026-12-22T14:03:48.334Z"
   },
   {
    "id": "muni-aizkraukle",
    "name": "Aizkraukles novads (pašvaldība)",
    "homepage": "https://www.aizkraukle.lv/lv/notikumu-kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 52,
-   "fetchedAt": "2026-12-22T00:38:19.902Z",
-   "lastOkAt": "2026-12-22T00:38:19.902Z"
+   "fetchedAt": "2026-12-22T14:03:50.364Z",
+   "lastOkAt": "2026-12-22T14:03:50.364Z"
   },
   {
    "id": "muni-balvi",
    "name": "Balvu novads (pašvaldība)",
    "homepage": "https://www.balvi.lv/lv/notikumu-kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 13,
-   "fetchedAt": "2026-12-22T00:38:12.836Z",
-   "lastOkAt": "2026-12-22T00:38:12.836Z"
+   "fetchedAt": "2026-12-22T14:03:59.504Z",
+   "lastOkAt": "2026-12-22T14:03:59.504Z"
   },
   {
    "id": "muni-dienvidkurzeme",
    "name": "Dienvidkurzemes novads (pašvaldība)",
    "homepage": "https://www.dkn.lv/lv/notikumu-kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 49,
-   "fetchedAt": "2026-12-22T00:38:18.925Z",
-   "lastOkAt": "2026-12-22T00:38:18.925Z"
+   "fetchedAt": "2026-12-22T14:03:55.232Z",
+   "lastOkAt": "2026-12-22T14:03:55.232Z"
   },
   {
    "id": "muni-jelgavas-novads",
    "name": "Jelgavas novads (pašvaldība)",
    "homepage": "https://www.jelgavasnovads.lv/lv/notikumu-kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 8,
-   "fetchedAt": "2026-12-22T00:38:17.969Z",
-   "lastOkAt": "2026-12-22T00:38:17.969Z"
+   "fetchedAt": "2026-12-22T14:03:51.554Z",
+   "lastOkAt": "2026-12-22T14:03:51.554Z"
   },
   {
    "id": "muni-kraslava",
    "name": "Krāslavas novads (pašvaldība)",
    "homepage": "https://www.kraslava.lv/lv/notikumu-kalendars",
-   "state": "cached",
-   "count": 42,
-   "fetchedAt": "2026-12-22T00:38:32.664Z",
-   "lastOkAt": "2026-12-22T00:38:32.664Z"
+   "state": "ok",
+   "count": 45,
+   "fetchedAt": "2026-12-22T14:04:08.591Z",
+   "lastOkAt": "2026-12-22T14:04:08.591Z"
   },
   {
    "id": "muni-livani",
    "name": "Līvānu novads (pašvaldība)",
    "homepage": "https://www.livani.lv/lv/notikumu-kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 2,
-   "fetchedAt": "2026-12-22T00:38:20.133Z",
-   "lastOkAt": "2026-12-22T00:38:20.133Z"
+   "fetchedAt": "2026-12-22T14:03:56.635Z",
+   "lastOkAt": "2026-12-22T14:03:56.635Z"
   },
   {
    "id": "muni-preili",
    "name": "Preiļu novads (pašvaldība)",
    "homepage": "https://www.preili.lv/lv/notikumu-kalendars",
-   "state": "cached",
-   "count": 14,
-   "fetchedAt": "2026-12-22T00:38:28.999Z",
-   "lastOkAt": "2026-12-22T00:38:28.999Z"
+   "state": "ok",
+   "count": 15,
+   "fetchedAt": "2026-12-22T14:04:09.128Z",
+   "lastOkAt": "2026-12-22T14:04:09.128Z"
   },
   {
    "id": "muni-ropazi",
    "name": "Ropažu novads (pašvaldība)",
    "homepage": "https://www.ropazi.lv/lv/notikumu-kalendars",
-   "state": "cached",
-   "count": 37,
-   "fetchedAt": "2026-12-22T00:38:24.642Z",
-   "lastOkAt": "2026-12-22T00:38:24.642Z"
+   "state": "ok",
+   "count": 43,
+   "fetchedAt": "2026-12-22T14:04:17.329Z",
+   "lastOkAt": "2026-12-22T14:04:17.329Z"
   },
   {
    "id": "muni-valka",
    "name": "Valkas novads (pašvaldība)",
    "homepage": "https://www.valka.lv/lv/notikumu-kalendars",
-   "state": "cached",
-   "count": 17,
-   "fetchedAt": "2026-12-22T00:38:31.132Z",
-   "lastOkAt": "2026-12-22T00:38:31.132Z"
+   "state": "ok",
+   "count": 18,
+   "fetchedAt": "2026-12-22T14:04:14.499Z",
+   "lastOkAt": "2026-12-22T14:04:14.499Z"
   },
   {
    "id": "muni-ventspils-novads",
    "name": "Ventspils novads (pašvaldība)",
    "homepage": "https://www.ventspilsnovads.lv/lv/notikumu-kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 12,
-   "fetchedAt": "2026-12-22T00:38:34.361Z",
-   "lastOkAt": "2026-12-22T00:38:34.361Z"
+   "fetchedAt": "2026-12-22T14:04:14.164Z",
+   "lastOkAt": "2026-12-22T14:04:14.164Z"
   },
   {
    "id": "niche-blusa",
@@ -371,18 +371,18 @@
    "id": "niche-lemade",
    "name": "LeMade School keramika",
    "homepage": "https://www.lemade.lv/nodarbibas",
-   "state": "cached",
+   "state": "failed",
    "count": 0,
-   "message": "Not run"
+   "message": "No events and no recent cache"
   },
   {
    "id": "niche-bt1",
    "name": "BT 1 izstādes Ķīpsalā",
    "homepage": "https://www.bt1.lv/",
-   "state": "cached",
+   "state": "ok",
    "count": 7,
-   "fetchedAt": "2026-12-22T00:38:34.749Z",
-   "lastOkAt": "2026-12-22T00:38:34.749Z"
+   "fetchedAt": "2026-12-22T14:04:16.689Z",
+   "lastOkAt": "2026-12-22T14:04:16.689Z"
   },
   {
    "id": "niche-kalnciems",
@@ -397,145 +397,145 @@
    "id": "lielais-dzintars",
    "name": "Lielais dzintars",
    "homepage": "https://lielaisdzintars.lv/lv/kalendars",
-   "state": "cached",
+   "state": "ok",
    "count": 89,
-   "fetchedAt": "2026-12-22T00:38:41.577Z",
-   "lastOkAt": "2026-12-22T00:38:41.577Z"
+   "fetchedAt": "2026-12-22T14:04:23.529Z",
+   "lastOkAt": "2026-12-22T14:04:23.529Z"
   },
   {
    "id": "gors",
    "name": "Latgales vēstniecība GORS",
    "homepage": "https://www.latgalesgors.lv/lv/notikumi",
-   "state": "cached",
+   "state": "ok",
    "count": 10,
-   "fetchedAt": "2026-12-22T00:39:26.891Z",
-   "lastOkAt": "2026-12-22T00:39:26.891Z"
+   "fetchedAt": "2026-12-22T14:05:03.018Z",
+   "lastOkAt": "2026-12-22T14:05:03.018Z"
   },
   {
    "id": "cesis-koncertzale",
    "name": "Koncertzāle Cēsis",
    "homepage": "https://www.cesukoncertzale.lv/pasakumi",
-   "state": "cached",
+   "state": "ok",
    "count": 20,
-   "fetchedAt": "2026-12-22T00:41:03.857Z",
-   "lastOkAt": "2026-12-22T00:41:03.857Z"
+   "fetchedAt": "2026-12-22T14:06:44.480Z",
+   "lastOkAt": "2026-12-22T14:06:44.480Z"
   },
   {
    "id": "valmieras-teatris",
    "name": "Valmieras Drāmas teātris",
    "homepage": "https://valmierasteatris.lv/kalendars/",
-   "state": "cached",
+   "state": "ok",
    "count": 85,
-   "fetchedAt": "2026-12-22T00:38:53.600Z",
-   "lastOkAt": "2026-12-22T00:38:53.600Z"
+   "fetchedAt": "2026-12-22T14:04:24.918Z",
+   "lastOkAt": "2026-12-22T14:04:24.918Z"
   },
   {
    "id": "dobele",
    "name": "Visit Dobele",
    "homepage": "https://visitdobele.lv/pasakumi",
-   "state": "cached",
+   "state": "ok",
    "count": 14,
-   "fetchedAt": "2026-12-22T00:39:10.675Z",
-   "lastOkAt": "2026-12-22T00:39:10.675Z"
+   "fetchedAt": "2026-12-22T14:04:42.006Z",
+   "lastOkAt": "2026-12-22T14:04:42.006Z"
   },
   {
    "id": "tukums",
    "name": "Visit Tukums",
    "homepage": "https://visittukums.lv/lv/Pasakumi",
-   "state": "cached",
+   "state": "ok",
    "count": 28,
-   "fetchedAt": "2026-12-22T00:39:47.374Z",
-   "lastOkAt": "2026-12-22T00:39:47.374Z"
+   "fetchedAt": "2026-12-22T14:05:05.360Z",
+   "lastOkAt": "2026-12-22T14:05:05.360Z"
   },
   {
    "id": "talsi",
    "name": "Visit Talsi",
    "homepage": "https://visittalsi.com/pasakumi/",
-   "state": "cached",
-   "count": 13,
-   "fetchedAt": "2026-12-22T00:39:19.173Z",
-   "lastOkAt": "2026-12-22T00:39:19.173Z"
+   "state": "ok",
+   "count": 11,
+   "fetchedAt": "2026-12-22T14:04:35.139Z",
+   "lastOkAt": "2026-12-22T14:04:35.139Z"
   },
   {
    "id": "latgale",
    "name": "Latgale Travel",
    "homepage": "https://latgale.travel/notikumi/",
-   "state": "cached",
-   "count": 17,
-   "fetchedAt": "2026-12-22T00:40:37.348Z",
-   "lastOkAt": "2026-12-22T00:40:37.348Z"
+   "state": "ok",
+   "count": 18,
+   "fetchedAt": "2026-12-22T14:05:54.577Z",
+   "lastOkAt": "2026-12-22T14:05:54.577Z"
   },
   {
    "id": "jelgava",
    "name": "Jelgavas pilsēta",
    "homepage": "https://www.jelgava.lv/pasakumi/",
-   "state": "cached",
-   "count": 36,
-   "fetchedAt": "2026-12-22T00:39:31.308Z",
-   "lastOkAt": "2026-12-22T00:39:31.308Z"
+   "state": "ok",
+   "count": 37,
+   "fetchedAt": "2026-12-22T14:04:46.091Z",
+   "lastOkAt": "2026-12-22T14:04:46.091Z"
   },
   {
    "id": "xiaomi-arena",
    "name": "Xiaomi Arēna",
    "homepage": "https://xiaomi-arena.com",
-   "state": "cached",
+   "state": "ok",
    "count": 23,
-   "fetchedAt": "2026-12-22T00:40:16.925Z",
-   "lastOkAt": "2026-12-22T00:40:16.925Z"
+   "fetchedAt": "2026-12-22T14:05:51.960Z",
+   "lastOkAt": "2026-12-22T14:05:51.960Z"
   },
   {
    "id": "palladium",
    "name": "Palladium Rīga",
    "homepage": "https://www.palladium.lv",
-   "state": "cached",
+   "state": "ok",
    "count": 14,
-   "fetchedAt": "2026-12-22T00:40:03.281Z",
-   "lastOkAt": "2026-12-22T00:40:03.281Z"
+   "fetchedAt": "2026-12-22T14:05:22.388Z",
+   "lastOkAt": "2026-12-22T14:05:22.388Z"
   },
   {
    "id": "hanzas-perons",
    "name": "Hanzas Perons",
    "homepage": "https://hanzasperons.lv",
-   "state": "cached",
-   "count": 59,
-   "fetchedAt": "2026-12-22T00:41:44.248Z",
-   "lastOkAt": "2026-12-22T00:41:44.248Z"
+   "state": "ok",
+   "count": 58,
+   "fetchedAt": "2026-12-22T14:07:01.661Z",
+   "lastOkAt": "2026-12-22T14:07:01.661Z"
   },
   {
    "id": "mezaparks",
    "name": "Mežaparka Lielā estrāde",
    "homepage": "https://estrade.riga.lv",
-   "state": "cached",
+   "state": "ok",
    "count": 1,
-   "fetchedAt": "2026-12-22T00:40:07.061Z",
-   "lastOkAt": "2026-12-22T00:40:07.061Z"
+   "fetchedAt": "2026-12-22T14:05:28.056Z",
+   "lastOkAt": "2026-12-22T14:05:28.056Z"
   },
   {
    "id": "opera",
    "name": "Latvijas Nacionālā opera un balets",
    "homepage": "https://www.opera.lv",
-   "state": "cached",
+   "state": "ok",
    "count": 44,
-   "fetchedAt": "2026-12-22T00:40:18.488Z",
-   "lastOkAt": "2026-12-22T00:40:18.488Z"
+   "fetchedAt": "2026-12-22T14:05:39.431Z",
+   "lastOkAt": "2026-12-22T14:05:39.431Z"
   },
   {
    "id": "nacionalais-teatris",
    "name": "Latvijas Nacionālais teātris",
    "homepage": "https://teatris.lv",
-   "state": "cached",
+   "state": "ok",
    "count": 20,
-   "fetchedAt": "2026-12-22T00:41:32.124Z",
-   "lastOkAt": "2026-12-22T00:41:32.124Z"
+   "fetchedAt": "2026-12-22T14:06:53.387Z",
+   "lastOkAt": "2026-12-22T14:06:53.387Z"
   },
   {
    "id": "lnmm",
    "name": "Latvijas Nacionālais mākslas muzejs",
    "homepage": "https://lnmm.gov.lv",
-   "state": "cached",
+   "state": "ok",
    "count": 25,
-   "fetchedAt": "2026-12-22T00:40:19.806Z",
-   "lastOkAt": "2026-12-22T00:40:19.806Z"
+   "fetchedAt": "2026-12-22T14:05:53.246Z",
+   "lastOkAt": "2026-12-22T14:05:53.246Z"
   },
   {
    "id": "dzintari",
@@ -550,10 +550,10 @@
    "id": "aluksne",
    "name": "Alūksnes novada pasākumi",
    "homepage": "https://aluksne.lv/",
-   "state": "cached",
+   "state": "ok",
    "count": 38,
-   "fetchedAt": "2026-12-22T00:40:20.944Z",
-   "lastOkAt": "2026-12-22T00:40:20.944Z"
+   "fetchedAt": "2026-12-22T14:05:55.301Z",
+   "lastOkAt": "2026-12-22T14:05:55.301Z"
   }
  ]
 }
